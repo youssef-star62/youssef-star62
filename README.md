@@ -59,7 +59,7 @@ I help businesses turn messy data into clear, actionable decisions using Power B
 
 
 - **Email:** youssefsherif20032003@gmail.com
-- **LinkedIn:** [linkedin.com/in/youssef-sherif](https://www.linkedin.com/in/youssef-sherif)
+- **LinkedIn:** [linkedin.com/in/youssef-sherif-](https://www.linkedin.com/in/youssef-sherif-/)
 - **Location:** Cairo, Egypt
 
 
