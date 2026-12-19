@@ -17,7 +17,7 @@ I help businesses turn messy data into clear, actionable decisions using Power B
 |---|---|---|
 | **[Fintech Fraud Intelligence Dashboard](https://github.com/youssef-star62/fintech-fraud-intelligence-dashboard)** | Power BI, Python, Prophet, scikit-learn | 3-page dashboard, 284K transactions, Isolation Forest + Random Forest, 30-day forecast |
 | **[Airline Satisfaction Dashboard](https://github.com/youssef-star62/Airline-Satisfaction-PowerBI)** | Power BI, DAX, Star Schema | 3-page dashboard over 103,904 passenger satisfaction surveys, 30+ DAX measures, 11-page executive PDF report |
-| **[Sales Performance Dashboard](https://github.com/youssef-star62/sales-performance-dashboard)** • [Live Demo](https://www.novypro.com/project/sales-performance-dashboard-41) | Power BI, DAX, Bookmarks | 7-page enterprise dashboard with drill-through, custom tooltips, root cause analysis |
+| **[Sales Performance Dashboard](https://github.com/youssef-star62/sales-performance-dashboard)** | Power BI, DAX, Bookmarks | 7-page enterprise dashboard with drill-through, custom tooltips, root cause analysis |
 | **[Meta Ads Intelligence Dashboard](https://github.com/youssef-star62/meta-ads-intelligence-dashboard)** | Power BI, Python, DAX | 5-page dashboard, 37 DAX measures, K-means creative clustering |
 | **[Coffee Shop Power BI Dashboard](https://github.com/youssef-star62/Coffee-Shop-Power-BI-Dashboard)** | Power BI, DAX, Power Query | RFM segmentation on 17K customers, 306K events |
 ---
